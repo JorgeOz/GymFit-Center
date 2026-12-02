@@ -1,35 +1,19 @@
-﻿<UserControl x:Class="GymFitCenter_Desktop.ClientesView"
+﻿<UserControl x:Class="GymFitCenter_Desktop.GimnasiosView"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
-             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
              xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
              xmlns:mat="http://materialdesigninxaml.net/winfx/xaml/themes"
              xmlns:iconPacks="http://metro.mahapps.com/winfx/xaml/iconpacks"
              xmlns:local="clr-namespace:GymFitCenter_Desktop"
              mc:Ignorable="d"
-             d:DesignHeight="450" d:DesignWidth="800">
-    
+             d:DesignHeight="450"
+             d:DesignWidth="800">
+
     <UserControl.Resources>
-        <!-- Estilo compartido por todas las tarjetas -->
-        <Style x:Key="TarjetaCliente"
-               TargetType="Border">
-            <Setter Property="Background"
-                    Value="#221c1c" />
-            <Setter Property="CornerRadius"
-                    Value="20" />
-            <Setter Property="Padding"
-                    Value="20" />
-            <Setter Property="Width"
-                    Value="280" />
-            <Setter Property="Margin"
-                    Value="10" />
-            <Setter Property="Cursor"
-                    Value="Hand" />
-            <Setter Property="Effect"
-                    Value="{DynamicResource MaterialDesignElevationShadow}" />
-            <EventSetter Event="MouseLeftButtonUp"
-                         Handler="Tarjeta_Click" />
+        <Style x:Key="TarjetaGimnasio" TargetType="Border" BasedOn="{StaticResource TarjetaBase}">
+            <EventSetter Event="MouseLeftButtonUp" Handler="Tarjeta_Click"/>
         </Style>
     </UserControl.Resources>
 
@@ -48,7 +32,7 @@
             </Grid.ColumnDefinitions>
 
             <Grid Grid.Column="0">
-                <TextBlock Text="Clientes"
+                <TextBlock Text="Gimnasios"
                            FontSize="26"
                            FontWeight="Bold"
                            FontFamily="Bahnschrift"
@@ -71,7 +55,7 @@
                                                     Width="14"
                                                     Height="14"
                                                     VerticalAlignment="Center" />
-                        <TextBlock Text="NUEVO CLEINTE"
+                        <TextBlock Text="NUEVO GIMNASIO"
                                    Margin="10,0,0,0"
                                    VerticalAlignment="Center" />
                     </StackPanel>
@@ -87,14 +71,14 @@
             <!-- WrapPanel para que salte a la siguiente línea cuando se llene. (Por si en un futuro se quieren añadir más gimnasios)-->
             <WrapPanel Orientation="Horizontal">
 
-                <Border Style="{StaticResource TarjetaCliente}">
+                <Border Style="{StaticResource TarjetaGimnasio}">
                     <StackPanel>
-                        <iconPacks:PackIconMaterial Kind="AccountTie"
+                        <iconPacks:PackIconMaterial Kind="Domain"
                                                     Width="28"
                                                     Height="28"
                                                     Foreground="#810100"
                                                     HorizontalAlignment="Left" />
-                        <TextBlock Text="Cbum"
+                        <TextBlock Text="GymFit Center Paterna"
                                    FontSize="18"
                                    FontWeight="Bold"
                                    FontFamily="Bahnschrift"
@@ -129,14 +113,14 @@
                     </StackPanel>
                 </Border>
 
-                <Border Style="{StaticResource TarjetaCliente}">
+                <Border Style="{StaticResource TarjetaGimnasio}">
                     <StackPanel>
-                        <iconPacks:PackIconMaterial Kind="Account"
+                        <iconPacks:PackIconMaterial Kind="Domain"
                                                     Width="28"
                                                     Height="28"
                                                     Foreground="#810100"
                                                     HorizontalAlignment="Left" />
-                        <TextBlock Text="David Laid"
+                        <TextBlock Text="GymFit Center Valencia"
                                    FontSize="18"
                                    FontWeight="Bold"
                                    FontFamily="Bahnschrift"
@@ -171,14 +155,14 @@
                     </StackPanel>
                 </Border>
 
-                <Border Style="{StaticResource TarjetaCliente}">
+                <Border Style="{StaticResource TarjetaGimnasio}">
                     <StackPanel>
-                        <iconPacks:PackIconMaterial Kind="Account"
+                        <iconPacks:PackIconMaterial Kind="Domain"
                                                     Width="28"
                                                     Height="28"
                                                     Foreground="#810100"
                                                     HorizontalAlignment="Left" />
-                        <TextBlock Text="Localix"
+                        <TextBlock Text="GymFit Center Torrente"
                                    FontSize="18"
                                    FontWeight="Bold"
                                    FontFamily="Bahnschrift"
@@ -213,14 +197,14 @@
                     </StackPanel>
                 </Border>
 
-                <Border Style="{StaticResource TarjetaCliente}">
+                <Border Style="{StaticResource TarjetaGimnasio}">
                     <StackPanel>
-                        <iconPacks:PackIconMaterial Kind="Account"
+                        <iconPacks:PackIconMaterial Kind="Domain"
                                                     Width="28"
                                                     Height="28"
                                                     Foreground="#810100"
                                                     HorizontalAlignment="Left" />
-                        <TextBlock Text="Oz"
+                        <TextBlock Text="GymFit Center Mislata"
                                    FontSize="18"
                                    FontWeight="Bold"
                                    FontFamily="Bahnschrift"

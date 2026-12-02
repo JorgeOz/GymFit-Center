@@ -12,22 +12,8 @@
         ResizeMode="NoResize" ShowInTaskbar="False"
         WindowStartupLocation="CenterOwner"
         ShowTitleBar="False"         
-        Icon="/Recursos/gymfit-app-icon.png"
+        Icon="/Recursos/Iconos/gymfit-app-icon.png"
         Background="#221c1c">
-
-    <mah:MetroWindow.Resources>
-        <!-- Estilo compartido -->
-        <Style x:Key="CampoGimnasio" TargetType="TextBox" BasedOn="{StaticResource MaterialDesignFloatingHintTextBox}">
-            <Setter Property="mat:HintAssist.IsFloating" Value="True"/>
-            <Setter Property="mat:TextFieldAssist.UnderlineBrush" Value="White"/>
-            <Setter Property="Foreground" Value="White"/>
-            <Setter Property="BorderBrush" Value="White"/>
-            <Setter Property="CaretBrush" Value="White"/>
-            <Setter Property="FontFamily" Value="Segoe UI"/>
-            <Setter Property="FontSize" Value="14"/>
-            <Setter Property="Margin" Value="0,20,0,0"/>
-        </Style>
-    </mah:MetroWindow.Resources>
 
     <Grid Margin="30">
         <Grid.RowDefinitions>
@@ -78,7 +64,7 @@
                 <Button x:Name="btnCancelar" Content="CANCELAR" IsCancel="True" Height="40" Padding="20,0"
                         Background="Transparent" Foreground="White" BorderBrush="#898989" BorderThickness="1"
                         FontFamily="Bahnschrift" mat:ButtonAssist.CornerRadius="15"/>
-                <Button x:Name="btnGuardar" Content="GUARDAR CAMBIOS" Height="40" Padding="20,0" Margin="10,0,0,0"
+                <Button x:Name="btnGuardar" Content="GUARDAR CAMBIOS" IsDefault="True" Height="40" Padding="20,0" Margin="10,0,0,0"
                         Background="#810100" Foreground="White" BorderBrush="Transparent" BorderThickness="0"
                         FontFamily="Bahnschrift" mat:ButtonAssist.CornerRadius="15"/>
             </StackPanel>

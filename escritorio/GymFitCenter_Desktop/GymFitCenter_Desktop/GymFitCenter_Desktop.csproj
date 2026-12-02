@@ -23,11 +23,18 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Resource Include="Recursos\gymfit-app-icon.png" />
-    <Resource Include="Recursos\gymfit-center-logo.png" />
-    <Resource Include="Recursos\gymfit-center-wordmark.png" />
-    <Resource Include="Recursos\gymfit-login-fondo.png" />
-    <Resource Include="Recursos\gymfit-login-logo.png" />
+    <Resource Include="Recursos\Iconos\gymfit-app-icon.png" />
+    <Resource Include="Recursos\Imagenes\gymfit-center-logo.png" />
+    <Resource Include="Recursos\Imagenes\gymfit-center-wordmark.png" />
+    <Resource Include="Recursos\Imagenes\gymfit-login-fondo.png" />
+    <Resource Include="Recursos\Imagenes\gymfit-login-logo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Datos\Repositorios\" />
+    <Folder Include="Modelos\" />
+    <Folder Include="ViewModel\" />
+    <Folder Include="Servicios\Interfaces\" />
   </ItemGroup>
 
 </Project>

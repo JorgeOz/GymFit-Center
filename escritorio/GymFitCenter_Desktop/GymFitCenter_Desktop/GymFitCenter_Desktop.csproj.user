@@ -2,13 +2,13 @@
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup />
   <ItemGroup>
-    <Compile Update="ClientesView.xaml.cs">
+    <Compile Update="Vista\UserControl\ClientesView.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Update="GimnasioDetalle.xaml.cs">
+    <Compile Update="Vista\Dialogos\GimnasioDetalle.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Update="GimnasiosView.xaml.cs">
+    <Compile Update="Vista\UserControl\GimnasiosView.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
     <Compile Update="MenuPrincipal.xaml.cs">

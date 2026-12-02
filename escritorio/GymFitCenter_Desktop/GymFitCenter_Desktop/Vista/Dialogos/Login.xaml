@@ -10,13 +10,13 @@
         Title="Login" Height="450" Width="800"
         WindowStartupLocation="CenterScreen"
         ShowTitleBar="False"
-        Icon="/Recursos/gymfit-app-icon.png"
+        Icon="/Recursos/Iconos/gymfit-app-icon.png"
         ResizeMode="NoResize">
         <!-- Atributos para ocultar la barra superior: ShowCloseButton="False" ShowMaxRestoreButton="False" ShowMinButton="False" -->
 
     <!-- Fondo -->
     <mah:MetroWindow.Background>
-        <ImageBrush ImageSource="/Recursos/gymfit-login-fondo.png" Stretch="UniformToFill"/>
+        <ImageBrush ImageSource="/Recursos/Imagenes/gymfit-login-fondo.png" Stretch="UniformToFill"/>
     </mah:MetroWindow.Background>
 
     <Grid>
@@ -29,7 +29,7 @@
 
         <!-- Parte Izquierda: Logo -->
         <Grid Grid.Column="0">
-            <Image Source="/Recursos/gymfit-login-logo.png" Stretch="Uniform" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <Image Source="/Recursos/Imagenes/gymfit-login-logo.png" Stretch="Uniform" HorizontalAlignment="Left" VerticalAlignment="Center"/>
         </Grid>
 
         <!-- Parte Derecha: Login -->

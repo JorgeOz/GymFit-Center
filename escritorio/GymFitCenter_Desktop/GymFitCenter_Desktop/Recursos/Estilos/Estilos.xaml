@@ -1,0 +1,27 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:mat="http://materialdesigninxaml.net/winfx/xaml/themes">
+
+    <!-- Campos de texto de los formularios -->
+    <Style x:Key="CampoGimnasio" TargetType="TextBox" BasedOn="{StaticResource MaterialDesignFloatingHintTextBox}">
+        <Setter Property="mat:HintAssist.IsFloating" Value="True"/>
+        <Setter Property="mat:TextFieldAssist.UnderlineBrush" Value="White"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="BorderBrush" Value="White"/>
+        <Setter Property="CaretBrush" Value="White"/>
+        <Setter Property="FontFamily" Value="Segoe UI"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="Margin" Value="0,20,0,0"/>
+    </Style>
+
+    <!-- Aspecto base de las tarjetas -->
+    <Style x:Key="TarjetaBase" TargetType="Border">
+        <Setter Property="Background" Value="#221c1c"/>
+        <Setter Property="CornerRadius" Value="20"/>
+        <Setter Property="Padding" Value="20"/>
+        <Setter Property="Width" Value="280"/>
+        <Setter Property="Margin" Value="10"/>
+        <Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="Effect" Value="{DynamicResource MaterialDesignElevationShadow}"/>
+    </Style>
+</ResourceDictionary>
